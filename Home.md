@@ -1,18 +1,9 @@
 Welcome to the 2016fallcp_hw wiki!
-課程導引網誌: http://chiamingyen.github.io/kmolab/blog/tag/2016fallcp.html
+#week1
+自學能力 + 程式能力 + 想像能力 = 創造力
 
-利用 Brython-server 建立的網際程式系統: http://8888.kmol.info
+自學能力 - 自學能力是指一個人獨立學習的能力, 也是一個人獲取知識的能力. 它是一個人多種智力因素的結合和多種心理機制參與的綜合性能力. 自學能力也是衡量一個人可持續發展能力的重要要素. 
+程式能力 - 利用工具安排規劃特定格式化流程的能力.
 
-利用 Github Pages 建立的 Reeborg 機器人網際程式系統: https://mdecourse.github.io/reeborg2016/reeborg.html
-
-用來建立 Windows 10 環境下跨操作系統的可攜 Python3 程式環境主體, Anaconda: https://www.continuum.io/downloads
-
-網際互動式 Delta 3D Printer: https://mdecourse.github.io/2016fallcp/delta/
-
-http://onlywei.github.io/explain-git-with-d3/
-
-https://github.com/jgm/gitit
-
-Python 導入系統軟體教學
-
-https://techcrunch.com/2016/05/17/coding-school-42-plans-to-educate-10000-students-in-silicon-valley-for-free/
+想像能力 - 因想而成像, 思令其成真之能力.
+#week2
