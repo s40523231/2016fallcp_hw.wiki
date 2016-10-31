@@ -1,9 +1,40 @@
 Welcome to the 2016fallcp_hw wiki!
 #week1
 自學能力 + 程式能力 + 想像能力 = 創造力
-
 自學能力 - 自學能力是指一個人獨立學習的能力, 也是一個人獲取知識的能力. 它是一個人多種智力因素的結合和多種心理機制參與的綜合性能力. 自學能力也是衡量一個人可持續發展能力的重要要素. 
 程式能力 - 利用工具安排規劃特定格式化流程的能力.
-
 想像能力 - 因想而成像, 思令其成真之能力.
+
 #week2
+建立自己的網站
+fork 2016fallcp
+
+#week3
+建立一個作業倉儲2016fallcp_hw
+ShareX錄製影片
+Vimeo上傳影片
+
+#week4
+修改Proxy (proxy.mde.tw)
+連接埠:3128
+使用近端程式修改 (start.dat)
+
+#week6
+git clone
+git beanch (分支)
+cd 名稱 (更換目錄)
+mkdir 名稱 (建立子目錄)
+Y:\名稱 > git clone 連結網址
+EX. cd tmp -> git clone 連結網址 -> 2016fallcpb -> user -> yen.leo
+
+#week7
+() 函式、功能
+([]) (元素)
+for i in range (起始,上限,增量值)
+range (圈定範圍)
+end="" (去除跳行)
+sep="" (去除空格)
+split(",") (切割)
+:-1
+
+#week8
