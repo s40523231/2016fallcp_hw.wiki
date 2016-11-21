@@ -38,3 +38,21 @@ split(",") (切割)
 :-1
 
 #week8
+SciTE使用
+data2 = open("w6_group.txt").read()
+1#print(data2)
+group = data2.splitlines()
+2#print(group)
+3#print(group[0]) result_g = []
+for i in group: 4#print(i)
+5#print(i.split(",")[:-1])
+for j in i.split(",")[:-1]:
+    result_g.append(j)
+print(result_g)
+data3 = open("w6_list.txt").read() registered = data3.splitlines()[:-1] print(registered)
+for m in registered: if m not in result_g: print(m)
+
+#week9
+期中考
+
+#week10
