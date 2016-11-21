@@ -56,3 +56,13 @@ for m in registered: if m not in result_g: print(m)
 期中考
 
 #week10
+@edit 與 @button 用法
+ctrl+B 用法(執行)
+try:except:用法
+Web blog = weblog (www->browser)
+category(類別)
+tag(標籤)
+search(尋找)
+date(日期)
+pelican markdown html
+圖書館借書
