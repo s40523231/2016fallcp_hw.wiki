@@ -66,3 +66,36 @@ search(尋找)
 date(日期)
 pelican markdown html
 圖書館借書
+
+#week11
+吉他譜
+
+#week12
+顯示出空格
+程式導出並展示
+重點訊息上加標籤
+
+#week13
+吉他譜練習
+
+#week15
+~script type="text/python3"@
+from browser import document
+from browser import alert
+def get_input(ev):
+    the_input= input("請輸入")
+    alert("輸入為:"+str(the_input))
+先定義一個input事件
+input事件為 "請輸入"
+之後會產生"輸入為(你輸入的字串)"
+document['ch01'].bind('click',get_input)
+~/script@
+~button id="ch01">取輸入後, 列印出來~/button@
+將這整個命令取名為"ch01"
+只要滑鼠使用點擊，就能執行get_input指令
+設定一個叫做"取輸入後, 列印出來"的按鈕
+把 "~" 改成 "<"
+把 "@" 改成 ">"
+
+#week16
+猜數字
